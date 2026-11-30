@@ -32,12 +32,12 @@
 			//เรียกข้อมูลที่กรอกในช่องจาก id ชื่อว่า userName
 			let username = document.getElementById('username').value
 			//นำ userName แสดงผลที่ id ชื่อว่า statusText
-			document.getElementById('myImg').textContent = username+'เปิดไฟ'
+			document.getElementById('statusText').textContent = username+'เปิดไฟ'
 	}
 		function turnOff() {
 			document.getElementById('myImg').src='img/pic_bulboff.gif'
 			let username = document.getElementById('username').value
-			document.getElementById('myImg').textContent = username+'ปิดไฟ'
+			document.getElementById('statusText').textContent = username+'ปิดไฟ'
 		}
 	</script>
 </body>
