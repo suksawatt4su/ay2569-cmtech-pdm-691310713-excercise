@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+	<body>
+		<h2>Greeting</h2>
+		<p id="demo"></p>
+		<script>
+			let hour = 11;
+			let isWeekend = false;
+			let greeting = "";
+				if(hour < 12){
+					greeting = "Good Morning";
+				}else if(hour < 18){
+					greeting = "Good Day";
+				}else{
+					greeting = "Good Evening";
+				}
+			let datType = isWeekend? "weekend" : "workday";
+			document.getElementById("demo").innerHTML = greeting + " - " + datType;
+		</script>
+	</body>
+</html>
